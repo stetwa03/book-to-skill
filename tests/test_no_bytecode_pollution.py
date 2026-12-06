@@ -51,6 +51,7 @@ ENTRY_POINTS = {
         "usage: discovery_tax.py [-h] --full-text FULL_TEXT [--skill-dir SKILL_DIR]"
     ),
     "book_to_skill/cli.py": "book-to-skill · turns a document into a structured agent skill",
+    "tools/skill_library.py": "usage: book-to-skill-library [-h]",
 }
 
 # Everything the four entry points import. Copied into the isolated deployment

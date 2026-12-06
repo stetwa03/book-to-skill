@@ -145,6 +145,9 @@ executes MCP tool calls and passes JSON/text payloads into these helpers:
 | `tools/validate_skill.py` | checks a generated SKILL.md against host rules (`--lens claude\|copilot\|amp\|hermes\|openclaw\|opencode`) |
 | `tools/scan_generated_skill.py` | advisory prompt-injection scan of a generated skill (see Security) |
 | `tools/write_skill_provenance.py` | writes the optional `provenance.json` (source sha256s from `metadata.json`, generator version, date) into a Mode 1 skill; metadata only, no prose |
+| `book_to_skill/library/` | deterministic, stdlib-only skill library: proposal validation, locator verification, relationship semantics, managed-block rendering, versioning, rollback, source removal, registry (see [Skill library & Evolve](library.md)) |
+| `tools/skill_library.py` | CLI shim for the library (`plan`, `apply`, `slice`, `candidates`, `rollback`, `diff`, `remove-source`, `explain`, `validate`, `coordinator`) |
+| `references/library-and-evolve.md` | lazy-loaded agent protocol for chapter / competency skills and Evolve |
 | `SKILL.md` | the generator spec (Steps 0–10 + fold-in workflow) |
 
 ## Security
@@ -203,5 +206,8 @@ is layered:
 - **New format** → add `book_to_skill/parsers/<fmt>.py`, register its extension in
   `config.py`, wire dependency probing in `dependencies.py`, branch in
   `utils.extract_single_file`.
+- **New library behavior** → relationship or provenance rules live in
+  `book_to_skill/library/integrate.py` and `sources.py`; rendering in
+  `render.py`. Keep semantic judgement in the proposal, not in code.
 - **New generation behavior** → edit the relevant Step in `SKILL.md`; keep it lean
   and back the change with evidence (see CONTRIBUTING.md).

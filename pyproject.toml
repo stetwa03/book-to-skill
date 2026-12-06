@@ -12,6 +12,7 @@ license = { text = "MIT" }
 
 [project.scripts]
 book-to-skill = "book_to_skill.cli:main"
+book-to-skill-library = "book_to_skill.library.cli:main"
 
 [project.optional-dependencies]
 html = ["trafilatura"]
