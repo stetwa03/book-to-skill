@@ -69,6 +69,11 @@ Local paths (Input Mode 1, default — no MCP required) and remote search (Input
 **Action:** Check MCP availability in Step 0, then read `references/search-and-read.md` only when Mode 2 Search & Read is triggered and follow its incremental MCP workflow (MCP discovery, confirmation, incremental chapter synthesis, Steps 8–11).
 **Output:** Same skill layout (`SKILL.md`, `chapters/`, `glossary.md`, `patterns.md`, `cheatsheet.md`) without saving a full raw book file.
 
+### 6. Skill Library — chapter / competency skills and Evolve
+**Trigger:** User asks for a skill per chapter or per competency, a library of skills, or to enrich existing library skills with further sources ("evolve", "add this book to my skills").
+**Action:** Extract with Steps 1–2, then read `references/library-and-evolve.md` only when this mode is triggered and follow it (proposal → `tools/skill_library.py plan` → approval → `apply`).
+**Output:** Versioned skills with `SKILL.md`, on-demand `references/`, and per-unit source provenance in `knowledge/`.
+
 ---
 
 ## Skill Locations

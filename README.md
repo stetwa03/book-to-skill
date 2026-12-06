@@ -153,6 +153,18 @@ Don't have the book file handy? When an MCP book provider (such as `libgen-mcp`)
 
 ---
 
+## 📚 Skill library & Evolve
+
+One book, one skill is the default. For a body of knowledge that grows, build a **library** instead: skills per chapter or per **competency** (for example `market-segmentation`, `end-user-profile`, `value-proposition`), then **evolve** them with further books, papers, documentation or your own notes.
+
+- **Integration, not appended summaries:** equivalent rules merge into one rule with several source references; alternatives stay separate with selection criteria; contradictions are kept and marked resolved or unresolved.
+- **Per-rule provenance:** every knowledge unit records its source, chapter and a verified locator, and whether it is the author's statement, an AI synthesis, an AI inference or your own rule. Quotes, chapters and page numbers that cannot be verified against the extracted text are rejected, not guessed.
+- **Safe evolution:** dry-run preview, accept or reject single changes, version snapshots, rollback, diff, source removal with recomputation, and protection of your manual edits.
+
+Details: [docs/library.md](docs/library.md) · agent protocol: [references/library-and-evolve.md](references/library-and-evolve.md).
+
+---
+
 ## 📥 Install
 
 ```bash
